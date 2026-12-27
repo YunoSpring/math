@@ -9,6 +9,7 @@ date-released: "2026-12-27"
 doi: "10.5281/zenodo.25684790"
 license: CC-BY-4.0
 url: "https://doi.org/10.5281/zenodo.25684790"
+repository-code: "https://github.com/YunoSpring/math"
 preferred-citation:
   type: article
   title: "A Six-Row Determinant Built from Four Values"

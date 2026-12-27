@@ -1,4 +1,4 @@
-# YunoSpring Mathematics
+# YunoSpring / math
 
 [日本語](#日本語) · [ORCID](https://orcid.org/0009-0008-8745-1395) · [X](https://x.com/migamiash) · [History](history.md)
 
@@ -19,7 +19,7 @@ v_{34}&0\\
 -v_{14}&-v_{14}\\
 -v_{23}&-v_{23}
 \end{pmatrix}
-=-2\prod_{1\le i<j\le 4}(b_j-b_i).
+=-2\prod_{1\le i\lt j\le 4}(b_j-b_i).
 $$
 
 Each difference is a factor because the rows become dependent when two values coincide. The second proof explains the coefficient. Only two terms survive a Laplace expansion, and each contributes the negative of the Vandermonde product.
