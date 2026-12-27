@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the versioned Zenodo preprint for this verification code."
+title: "A Six-Row Determinant Built from Four Values"
+authors:
+  - family-names: "YunoSpring"
+    orcid: "https://orcid.org/0009-0008-8745-1395"
+version: "1.0"
+date-released: "2026-12-27"
+doi: "10.5281/zenodo.25684790"
+license: CC-BY-4.0
+url: "https://doi.org/10.5281/zenodo.25684790"
+preferred-citation:
+  type: article
+  title: "A Six-Row Determinant Built from Four Values"
+  authors:
+    - family-names: "YunoSpring"
+      orcid: "https://orcid.org/0009-0008-8745-1395"
+  publisher:
+    name: "Zenodo"
+  version: "1.0"
+  year: 2026
+  date-published: "2026-12-27"
+  doi: "10.5281/zenodo.25684790"
+  url: "https://doi.org/10.5281/zenodo.25684790"
+  data-type: "Preprint"
