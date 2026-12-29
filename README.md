@@ -2,17 +2,19 @@
 
 [日本語](#日本語) · [ORCID](https://orcid.org/0009-0008-8745-1395) · [X](https://x.com/migamiash) · [History](history.md)
 
-## 002 · [Delayed Detection by Polynomial Moments: A Local Problem Motivated by the Hodge Conjecture](https://doi.org/10.5281/zenodo.25749927)
+## 002 · [Delayed Detection by Polynomial Moments: A Local Problem Motivated by the Hodge Conjecture](https://doi.org/10.5281/zenodo.25753716)
 
-**Preprint** · 29 December 2026 · Version 1.0 · [Zenodo](https://zenodo.org/records/25749927)
+**Preprint** · 29 December 2026 · Version 1.1 · [Zenodo](https://zenodo.org/records/25753716)
 
 How many polynomial moments do we need to detect the strip between two graphs? Even when the graphs meet transversely at exactly two points in a fixed bidisc, no single degree bound works for every pair. If their difference polynomial has $s$ distinct complex roots, counting those outside the disc, some moment of total degree at most $s-2$ detects the strip.
 
 This local question arose in research on the Hodge conjecture. The note neither proves nor disproves the conjecture.
 
-[Signed PDF · English pp. 1–3](https://zenodo.org/records/25749927/files/paper.pdf) · [Files and citation](https://zenodo.org/records/25749927) · [Check the example in §3.2](https://zenodo.org/records/25749927/files/check.py)
+[Signed PDF · English pp. 1–3](https://zenodo.org/records/25753716/files/paper.pdf) · [Files and citation](https://zenodo.org/records/25753716) · [Check the example in §3.2](https://zenodo.org/records/25753716/files/check.py)
 
-For 002, cite [10.5281/zenodo.25749927](https://doi.org/10.5281/zenodo.25749927). The repository’s citation file applies to 001 only. The 002 manuscript and documentation are under CC BY 4.0, and the two scripts are under MIT.
+Version 1.1 clarifies the connection to earlier work and adds a reference. The theorem, proof and worked example are unchanged. [Version 1.0](https://doi.org/10.5281/zenodo.25749927)
+
+For 002 v1.1, cite [10.5281/zenodo.25753716](https://doi.org/10.5281/zenodo.25753716). The repository’s citation file applies to 001 only. The 002 manuscript and documentation are under CC BY 4.0, and the two scripts are under MIT.
 
 ## 001 · A Six-Row Determinant Built from Four Values
 
@@ -54,15 +56,17 @@ All coefficients agree. 24 nonzero monomials.
 
 ## 日本語
 
-### 002 · [多項式モーメントによる検出の遅れ ― ホッジ予想に動機づけられた局所問題](https://doi.org/10.5281/zenodo.25749927)
+### 002 · [多項式モーメントによる検出の遅れ ― ホッジ予想に動機づけられた局所問題](https://doi.org/10.5281/zenodo.25753716)
 
 二つのグラフに挟まれた帯を検出するには、何次までの多項式を試せばよいのでしょうか。固定した双円板の中で横断交点がちょうど二つでも、すべての組に共通する次数の上限はありません。一方、グラフの差を表す多項式が円板の外も含めて相異なる複素根を $s$ 個もつなら、総次数 $s-2$ 以下のどこかで検出できます。
 
 ホッジ予想の研究から生まれた局所問題です。ホッジ予想の証明や反例を主張するものではありません。
 
-[署名済みの論文・日本語は4〜6ページ](https://zenodo.org/records/25749927/files/paper.pdf#page=4) · [全7ファイルと引用情報](https://zenodo.org/records/25749927) · [第3.2節の具体例の検算](https://zenodo.org/records/25749927/files/check.py)
+[署名済みの論文・日本語は4〜6ページ](https://zenodo.org/records/25753716/files/paper.pdf#page=4) · [全7ファイルと引用情報](https://zenodo.org/records/25753716) · [第3.2節の具体例の検算](https://zenodo.org/records/25753716/files/check.py)
 
-002の引用には [10.5281/zenodo.25749927](https://doi.org/10.5281/zenodo.25749927) をお使いください。リポジトリの引用ファイルは001専用です。002の論文・文書はCC BY 4.0、二つのスクリプトはMITです。
+1.1版では先行研究との関係を明記し、文献を追加しました。定理・証明・具体例に変更はありません。[1.0版](https://doi.org/10.5281/zenodo.25749927)
+
+002の1.1版の引用には [10.5281/zenodo.25753716](https://doi.org/10.5281/zenodo.25753716) をお使いください。リポジトリの引用ファイルは001専用です。002の論文・文書はCC BY 4.0、二つのスクリプトはMITです。
 
 ### 001 · 四つの値から作る六行の行列式
 

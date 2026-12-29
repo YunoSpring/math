@@ -1,5 +1,16 @@
 # Publication history · 公開履歴
 
+## 2026-12-29 · Version 1.1
+
+**002 · Delayed Detection by Polynomial Moments: A Local Problem Motivated by the Hodge Conjecture**<br>
+多項式モーメントによる検出の遅れ ― ホッジ予想に動機づけられた局所問題
+
+Section 3.1 now links the upper bound to the moment recurrence of Batenkov and Binyamini. The note also cites Ferudun’s result on power moments. The theorem, proof and worked example are unchanged.
+
+第3.1節で検出次数の上限と Batenkov・Binyamini の漸化式との関係を明記し、Ferudun の冪モーメントに関する文献を追加しました。定理・証明・具体例に変更はありません。
+
+[Version DOI](https://doi.org/10.5281/zenodo.25753716) · [Files](https://zenodo.org/records/25753716) · [Index](README.md)
+
 ## 2026-12-29 · Version 1.0
 
 **002 · Delayed Detection by Polynomial Moments: A Local Problem Motivated by the Hodge Conjecture**  
