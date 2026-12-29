@@ -1,5 +1,16 @@
 # Publication history · 公開履歴
 
+## 2026-12-29 · 003 · Version 1.0
+
+**Degree Descent for Nodal Divisors Detecting a Primitive Hodge Class**<br>
+原始ホッジ類を検出する節点因子の次数降下
+
+The bilingual preprint gives a sufficient condition for descent in degree. The accompanying Python script checks first-jet matrices on a smooth quadric fourfold using rational arithmetic.
+
+次数を下げても検出が保たれる十分条件を、日英併記の短報で示しました。付属のPythonコードでは、滑らかな四次元二次超曲面上の具体例で一次ジェット行列を有理数演算により検算できます。
+
+[Version DOI](https://doi.org/10.5281/zenodo.25755141) · [Files](https://zenodo.org/records/25755141) · [Index](README.md)
+
 ## 2026-12-29 · Version 1.1
 
 **002 · Delayed Detection by Polynomial Moments: A Local Problem Motivated by the Hodge Conjecture**<br>

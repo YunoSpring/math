@@ -2,6 +2,16 @@
 
 [日本語](#日本語) · [ORCID](https://orcid.org/0009-0008-8745-1395) · [X](https://x.com/migamiash) · [History](history.md)
 
+## 003 · [Degree Descent for Nodal Divisors Detecting a Primitive Hodge Class](https://doi.org/10.5281/zenodo.25755141)
+
+**Preprint** · 29 December 2026 · Version 1.0 · [Zenodo](https://zenodo.org/records/25755141)
+
+Suppose a primitive Hodge class restricts nontrivially to a nodal divisor. Can a divisor of lower degree detect the same class? Any nonzero section of lower positive degree that vanishes to order at least two at every node gives one. If a nodal divisor achieves the minimum positive degree among all detecting divisors, the note gives a lower bound on its number of nodes for degrees at least two.
+
+[English pp. 1–2](https://zenodo.org/records/25755141/files/paper.pdf) · [Examples and citation](https://zenodo.org/records/25755141) · [Check the examples](https://zenodo.org/records/25755141/files/check.py)
+
+Cite [10.5281/zenodo.25755141](https://doi.org/10.5281/zenodo.25755141) for 003. The paper and documentation are under CC BY 4.0, and the scripts are under MIT.
+
 ## 002 · [Delayed Detection by Polynomial Moments: A Local Problem Motivated by the Hodge Conjecture](https://doi.org/10.5281/zenodo.25753716)
 
 **Preprint** · 29 December 2026 · Version 1.1 · [Zenodo](https://zenodo.org/records/25753716)
@@ -55,6 +65,14 @@ All coefficients agree. 24 nonzero monomials.
 ```
 
 ## 日本語
+
+### 003 · [原始ホッジ類を検出する節点因子の次数降下](https://doi.org/10.5281/zenodo.25755141)
+
+ある節点因子で検出できる原始ホッジ類を、より低い次数でも検出できるでしょうか。全節点で二次以上で消えるより低い正次数の非零切断があれば、その零因子が答えになります。検出するすべての因子の中で、次数2以上の節点因子が最小次数を達成するとき、その節点数の下限も導きます。
+
+[日本語3〜4頁](https://zenodo.org/records/25755141/files/paper.pdf#page=3) · [検算・引用情報](https://zenodo.org/records/25755141) · [具体例の検算コード](https://zenodo.org/records/25755141/files/check.py)
+
+003の引用には [10.5281/zenodo.25755141](https://doi.org/10.5281/zenodo.25755141) をお使いください。論文・文書はCC BY 4.0、スクリプトはMITです。
 
 ### 002 · [多項式モーメントによる検出の遅れ ― ホッジ予想に動機づけられた局所問題](https://doi.org/10.5281/zenodo.25753716)
 
