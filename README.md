@@ -2,6 +2,14 @@
 
 [日本語](#日本語) · [ORCID](https://orcid.org/0009-0008-8745-1395) · [X](https://x.com/migamiash) · [History](history.md)
 
+## 004 · [Exact Delay in a Fixed Pencil on a Product of Projective Spaces](https://doi.org/10.5281/zenodo.25787297)
+
+**Preprint** · 30 December 2026 · Version 1.0 · [Zenodo](https://zenodo.org/records/25787297)
+
+How long can a lifting obstruction remain hidden in a fixed pencil? In this example, for each denominator exponent N ≥ 2, the congruence has a solution modulo $z^N$ but none modulo $z^{N+1}$. The paper gives explicit lifts and a formula for computing any row of the normalized transfer directly.
+
+[English pp. 1–6](https://zenodo.org/records/25787297/files/paper.pdf) · [Verification scripts and results](https://zenodo.org/records/25787297/files/verification.zip) · [SHA-256](https://zenodo.org/records/25787297/files/SHA256SUMS.txt)
+
 ## 003 · [Degree Descent for Nodal Divisors Detecting a Primitive Hodge Class](https://doi.org/10.5281/zenodo.25755141)
 
 **Preprint** · 29 December 2026 · Version 1.0 · [Zenodo](https://zenodo.org/records/25755141)
@@ -65,6 +73,12 @@ All coefficients agree. 24 nonzero monomials.
 ```
 
 ## 日本語
+
+### 004 · [射影空間の積上の固定ペンシルにおける持ち上げ障害の初出次数](https://doi.org/10.5281/zenodo.25787297)
+
+ペンシルを固定したまま、持ち上げの障害はどこまで隠れるでしょうか。この例では、分母に許す指数を N ≥ 2 とすると、合同式は z の N 乗を法として解け、N+1 乗を法とすると初めて解けなくなります。持ち上げを具体的に構成し、正規化移送の任意の行を直接求める式を示します。
+
+[日本語7〜12頁](https://zenodo.org/records/25787297/files/paper.pdf#page=7) · [検算コードと結果](https://zenodo.org/records/25787297/files/verification.zip) · [SHA-256](https://zenodo.org/records/25787297/files/SHA256SUMS.txt)
 
 ### 003 · [原始ホッジ類を検出する節点因子の次数降下](https://doi.org/10.5281/zenodo.25755141)
 

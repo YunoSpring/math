@@ -1,5 +1,16 @@
 # Publication history · 公開履歴
 
+## 2026-12-30 · 004 · Version 1.0
+
+**Exact Delay in a Fixed Pencil on a Product of Projective Spaces**<br>
+射影空間の積上の固定ペンシルにおける持ち上げ障害の初出次数
+
+The bilingual preprint constructs a fixed pencil with a prescribed lifting delay. The supplement checks 77 parameter pairs and computes exact ranks over the rationals for two full examples.
+
+指定した長さで持ち上げの障害が現れる例を、固定ペンシルで構成しました。付属資料では77組のパラメータを検算し、2例について行列全体の階数を有理数上で厳密に計算しています。
+
+[Version DOI](https://doi.org/10.5281/zenodo.25787297) · [Files](https://zenodo.org/records/25787297) · [Index](README.md)
+
 ## 2026-12-29 · 003 · Version 1.0
 
 **Degree Descent for Nodal Divisors Detecting a Primitive Hodge Class**<br>
