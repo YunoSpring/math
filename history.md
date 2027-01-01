@@ -1,5 +1,16 @@
 # Publication history · 公開履歴
 
+## 2027-01-01 · 005 · Version 0.1.1
+
+**Detecting a class in a finite table**<br>
+有限の表で一つの類を検出する
+
+The bilingual preprint gives integral bases for four fixed products of elliptic curves. The primitive ranks for the product polarization are 2, 10, 20 and 7. The supplement includes exact checks and four negative controls.
+
+楕円曲線の積の四例で整数ホッジ類の基底を示しました。積偏極に対する原始部分の階数は順に2、10、20、7です。厳密計算と4種類の異常対照を付属しています。
+
+[Version DOI](https://doi.org/10.5281/zenodo.25868810) · [Files](https://zenodo.org/records/25868810) · [Index](README.md)
+
 ## 2026-12-30 · 004 · Version 1.0
 
 **Exact Delay in a Fixed Pencil on a Product of Projective Spaces**<br>
