@@ -2,6 +2,14 @@
 
 [日本語](#日本語) · [ORCID](https://orcid.org/0009-0008-8745-1395) · [X](https://x.com/migamiash) · [History](history.md)
 
+## 005 · [Detecting a class in a finite table](https://doi.org/10.5281/zenodo.25868810)
+
+**Preprint** · 1 January 2027 · Version 0.1.1 · [Zenodo](https://zenodo.org/records/25868810)
+
+Three readings of one class are −4, 2 and 2. Their sum is zero. How many measurements distinguish all the remaining directions? This note gives explicit integral bases and primitive ranks for four products of elliptic curves, with reproducible exact calculations.
+
+[English pp. 1–3](https://zenodo.org/records/25868810/files/note.pdf) · [Verification scripts and results](https://zenodo.org/records/25868810/files/verification.zip) · [SHA-256](https://zenodo.org/records/25868810/files/SHA256SUMS.txt)
+
 ## 004 · [Exact Delay in a Fixed Pencil on a Product of Projective Spaces](https://doi.org/10.5281/zenodo.25787297)
 
 **Preprint** · 30 December 2026 · Version 1.0 · [Zenodo](https://zenodo.org/records/25787297)
