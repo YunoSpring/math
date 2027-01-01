@@ -1,4 +1,4 @@
-# YunoSpring / math
+# YunoSpring / math　
 
 [日本語](#日本語) · [ORCID](https://orcid.org/0009-0008-8745-1395) · [X](https://x.com/migamiash) · [History](history.md)
 
