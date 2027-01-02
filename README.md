@@ -2,6 +2,14 @@
 
 [日本語](#日本語) · [ORCID](https://orcid.org/0009-0008-8745-1395) · [X](https://x.com/migamiash) · [History](history.md)
 
+## [Detecting primitive Hodge classes](https://doi.org/10.5281/zenodo.25895334)
+
+**Preprint** · 2 January 2027 · Version 0.1.1 · [Zenodo](https://zenodo.org/records/25895334)
+
+How can we recover a nonzero intersection number when an auxiliary class cancels it? This note gives a correction on a common support and checks 2,081 entries across 83 rows in four examples.
+
+[English PDF](publications/detecting-primitive-hodge-classes/v0.1.1/note-en.pdf) · [Japanese PDF](publications/detecting-primitive-hodge-classes/v0.1.1/note-ja.pdf) · [SHA-256](publications/detecting-primitive-hodge-classes/v0.1.1/SHA256SUMS.txt)
+
 ## 006 · [Recovering 83 readings from 39](https://doi.org/10.5281/zenodo.25878353)
 
 **Preprint** · 2 January 2027 · Version 0.1.1 · [Zenodo](https://zenodo.org/records/25878353)
@@ -89,6 +97,12 @@ All coefficients agree. 24 nonzero monomials.
 ```
 
 ## 日本語
+
+### [原始ホッジ類をどこまで検出できるか](https://doi.org/10.5281/zenodo.25895334)
+
+補助的な類を加えると、元の交叉数が非零でも相殺されて零になることがあります。同じ台の上で元の値を取り戻す補正を示し、四例で83行・2,081成分を検算しました。
+
+[日本語版 PDF](publications/detecting-primitive-hodge-classes/v0.1.1/note-ja.pdf) · [英語版 PDF](publications/detecting-primitive-hodge-classes/v0.1.1/note-en.pdf) · [SHA-256](publications/detecting-primitive-hodge-classes/v0.1.1/SHA256SUMS.txt)
 
 ### 006 · [四つの原始ホッジ格子における整数係数の復元](https://doi.org/10.5281/zenodo.25878353)
 
