@@ -1,5 +1,16 @@
 # Publication history · 公開履歴
 
+## 2027-01-02 · 006 · Version 0.1.1
+
+**Recovering 83 readings from 39**<br>
+四つの原始ホッジ格子における整数係数の復元
+
+For four primitive Hodge lattices, the selected rows form integral bases of the measured row lattices. The verification package checks all 1,160 decoder entries and all 607 single-row exchanges.
+
+四つの原始ホッジ格子で、選択した行がそれぞれ測定行格子の整数基底になることを示しました。復元行列の全1,160成分と、一行交換の全607通りを検算できます。
+
+[Version DOI](https://doi.org/10.5281/zenodo.25878353) · [Files](https://zenodo.org/records/25878353) · [Index](README.md)
+
 ## 2027-01-01 · 005 · Version 0.1.1
 
 **Detecting a class in a finite table**<br>

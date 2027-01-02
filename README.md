@@ -2,6 +2,14 @@
 
 [日本語](#日本語) · [ORCID](https://orcid.org/0009-0008-8745-1395) · [X](https://x.com/migamiash) · [History](history.md)
 
+## 006 · [Recovering 83 readings from 39](https://doi.org/10.5281/zenodo.25878353)
+
+**Preprint** · 2 January 2027 · Version 0.1.1 · [Zenodo](https://zenodo.org/records/25878353)
+
+How many of the original measurements must we keep? In four fixed tables, 39 readings recover all 83 using integer coefficients. A single exchange doubles the lattice index in three examples, but only one requires a larger multiplier to recover the input coordinates.
+
+[English pp. 1–3](https://zenodo.org/records/25878353/files/note.pdf) · [Verification scripts and results](https://zenodo.org/records/25878353/files/verification.zip) · [SHA-256](https://zenodo.org/records/25878353/files/SHA256SUMS.txt)
+
 ## 005 · [Detecting a class in a finite table](https://doi.org/10.5281/zenodo.25868810)
 
 **Preprint** · 1 January 2027 · Version 0.1.1 · [Zenodo](https://zenodo.org/records/25868810)
@@ -81,6 +89,12 @@ All coefficients agree. 24 nonzero monomials.
 ```
 
 ## 日本語
+
+### 006 · [四つの原始ホッジ格子における整数係数の復元](https://doi.org/10.5281/zenodo.25878353)
+
+元の測定を何行残せば、すべての値を復元できるでしょうか。固定した四表では、計39行から全83行の測定値が整数係数で戻ります。同じ一行交換で格子指数が2倍になる三例のうち、座標の読出倍率も増えるのは一例です。
+
+[日本語4〜6頁](https://zenodo.org/records/25878353/files/note.pdf#page=4) · [検算コードと結果](https://zenodo.org/records/25878353/files/verification.zip) · [SHA-256](https://zenodo.org/records/25878353/files/SHA256SUMS.txt)
 
 ### 005 · [有限の表で一つの類を検出する](https://doi.org/10.5281/zenodo.25868810)
 
